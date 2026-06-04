@@ -60,15 +60,20 @@ export default function RootLayout({
           </div>
         </nav>
         <main className="pt-16">
-          {children}
-          <div className="flex justify-center py-8">
+          <div className="w-full flex justify-center py-6 border-b border-gray-800 bg-gray-900/30">
             <div id="container-dd56baff4a36877fbbf4a15db9d9965a"></div>
           </div>
+          {children}
         </main>
 
         {/* Adsterra Scripts */}
-        <Script src="https://pl29631889.effectivecpmnetwork.com/07/18/e6/0718e6bae778685f8b03d0ad140f0085.js" strategy="afterInteractive" />
         <Script 
+          id="adsterra-social"
+          src="https://pl29631889.effectivecpmnetwork.com/07/18/e6/0718e6bae778685f8b03d0ad140f0085.js" 
+          strategy="afterInteractive" 
+        />
+        <Script 
+          id="adsterra-banner"
           src="https://pl29631890.effectivecpmnetwork.com/dd56baff4a36877fbbf4a15db9d9965a/invoke.js" 
           strategy="afterInteractive"
           data-cfasync="false"
