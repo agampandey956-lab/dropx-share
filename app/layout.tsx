@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import "./globals.css";
 import Link from "next/link";
+import Script from "next/script";
 
 export const metadata: Metadata = {
   title: "DropX - Share files instantly",
@@ -46,13 +47,32 @@ export default function RootLayout({
                 >
                   Terms & Conditions
                 </Link>
+                <a 
+                  href="https://www.effectivecpmnetwork.com/w53cczc9vf?key=5306eae66effae488bf818302b812fe0"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="px-3 py-2 rounded-lg text-blue-400 hover:text-blue-300 hover:bg-gray-800 transition-all duration-200 text-sm font-medium"
+                >
+                  Sponsored
+                </a>
               </div>
             </div>
           </div>
         </nav>
         <main className="pt-16">
           {children}
+          <div className="flex justify-center py-8">
+            <div id="container-dd56baff4a36877fbbf4a15db9d9965a"></div>
+          </div>
         </main>
+
+        {/* Adsterra Scripts */}
+        <Script src="https://pl29631889.effectivecpmnetwork.com/07/18/e6/0718e6bae778685f8b03d0ad140f0085.js" strategy="afterInteractive" />
+        <Script 
+          src="https://pl29631890.effectivecpmnetwork.com/dd56baff4a36877fbbf4a15db9d9965a/invoke.js" 
+          strategy="afterInteractive"
+          data-cfasync="false"
+        />
       </body>
     </html>
   );
